@@ -1,0 +1,86 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.card {
+  background: #13131f;
+  border: 1px solid #ffffff0f;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 540px;
+}
+
+.header { margin-bottom: 1.5rem; }
+.header h1 { font-size: 1.6rem; font-weight: 700; color: #f0f0ff; }
+.subtitle { font-size: 0.8rem; color: #a78bfa; margin-top: 0.2rem; }
+.progress { font-size: 0.8rem; color: #8888aa; margin-top: 0.5rem; }
+
+.error-banner {
+  background: #ff444415;
+  border: 1px solid #ff444430;
+  color: #ff7777;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input {
+  flex: 1;
+  background: #0a0a14;
+  border: 1px solid #ffffff15;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  color: #e2e2f0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todo-input:focus { border-color: #a78bfa60; }
+
+.btn-add {
+  background: #a78bfa;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.4rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover { background: #9061f9; }
+
+.todo-list { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.status-text { color: #8888aa; font-size: 0.88rem; text-align: center; padding: 1rem 0; }
+
+.footer-hint {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: #555570;
+  text-align: center;
+}
+
+.footer-hint code {
+  background: #ffffff08;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  color: #a78bfa;
+  font-size: 0.75rem;
+}
